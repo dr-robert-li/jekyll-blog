@@ -59,7 +59,7 @@ Crucially, to make personalization tractable for ordinary citizens—and prevent
 
 1. **Plural Open-Weights Base Models** (architecturally distinct public utilities).
 2. **Sycophancy-Unlearned Civic Adapters** (stripping consumer-oriented agreeability).
-3. **Moral Baseline LoRAs** (5–7 orthogonal normative archetypes—e.g., utilitarian/growth-maximizing, communitarian/solidarist, libertarian/property-rights, precautionary/ecological, egalitarian/distributive—grounded in moral psychology frameworks such as Schwartz’s (1992) basic human values).
+3. **Moral Baseline LoRAs** (5–7 distinct normative archetypes—e.g., utilitarian/growth-maximizing, communitarian/solidarist, libertarian/property-rights, precautionary/ecological, egalitarian/distributive—grounded in moral psychology frameworks such as Schwartz’s (1992) basic human values).
 4. **Citizen Delta-LoRAs and Persona Memory** (lightweight local fine-tunes capturing an individual's specific economic position, geography, and priorities).
 
 Just as software engineers today interrogate open-weights models via model cards and unopinionated evaluation harnesses, civic institutions—unions, trade associations, consumer advocates, and academic labs—evolve into **auditing intermediaries** that continuously benchmark base models and moral baselines, publishing open performance and bias profiles so citizens can choose their substrate with eyes open.
@@ -186,7 +186,7 @@ Ostrom, E. (2010). Beyond markets and states: Polycentric governance of complex 
 
 Ovadya, A., Redman, K., Thorburn, L., et al. (2025). Democratic AI is possible: The Democracy Levels Framework shows how it might work. *arXiv*. https://arxiv.org/abs/2411.09222
 
-Park, J. S., et al. (2024). Generative agent simulations of 1,000 people. *arXiv*. https://arxiv.org/abs/2411.10109
+Park, J. S., et al. (2024). AI simulations grounded in rich self-reports increase accuracy and reduce distortion. *arXiv*. https://arxiv.org/abs/2411.10109
 
 Piao, J., et al. (2025). AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society. *arXiv*. https://arxiv.org/abs/2502.08691
 
