@@ -150,6 +150,8 @@ An intellectually honest thesis must state clearly how it could break. Four fail
 
 While isolated primitives of this vision—multi-agent debate, AI-mediated deliberation, and small-scale synthetic societies—have been explored in recent literature (Piao et al., 2025; Park et al., 2024; Ovadya et al., 2025), **no integrated system has yet tested sycophancy-unlearned moral-baseline models, anti-capture federated N-order causal routing, and structured convergence in a closed-loop political-economic simulation.** A companion research program (`AGORA-BENCH`) outlines a repeatable, falsifiable experimental framework to build and stress-test this architecture at town scale before any real-world Phase 0 deployment is attempted.
 
+*The AGORA-BENCH project plan and code are on GitHub: [dr-robert-li/AGORA-BENCH](https://github.com/dr-robert-li/AGORA-BENCH).*
+
 ---
 
 ## References
