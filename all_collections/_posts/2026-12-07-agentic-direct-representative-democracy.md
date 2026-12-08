@@ -96,7 +96,7 @@ Aggregation—which social choice theory since Arrow (1951) has shown is never a
 
 On the positive side, AI-mediated deliberation can synthesize novel compromises that outperform static voting and human mediators. *The Habermas Machine* demonstrated across 5,734 UK participants that iterative AI synthesis produces consensus statements rated clearer, more informative, and fairer than human-mediated equivalents while preserving dissenting minority perspectives (Tessler et al., 2024). Similarly, **Generative Social Choice** (Fish et al., 2024; Boehmer, Fish, & Procaccia, 2025) proved that LLMs can overcome classical voting-theory bottlenecks by generating unforeseen compromise policies and proportionally representative slates.
 
-However, naive multi-agent debate suffers from a fatal pathology: **sycophancy and disagreement collapse**. Even as frontier open-weights labs have sharply reduced explicit *factual* sycophancy, post-training via RLHF still structurally rewards *social sycophancy*—politeness, framing validation, and face-preserving accommodation in normative disputes. Yao et al. (2025) formalized this as the **Disagreement Collapse Rate (DCR)**, showing that multi-turn peer pressure causes agreeable agents to abandon valid minority positions in "flip cascades" toward premature, suboptimal consensus. Likewise, Chuang et al. (2024) demonstrated that networked agent opinion dynamics are highly sensitive to memory architecture and confirmation bias. Compounding this, when citizens mount LoRAs on plural base models, subtle architectural asymmetries in assertiveness can invisibly skew outcomes—mirroring how modest model capability gaps shifted surplus without affecting perceived fairness in Anthropic’s (2025) *Project Deal* and Zhu et al.’s (2025) negotiation experiments.
+However, naive multi-agent debate suffers from a fatal pathology: **sycophancy and disagreement collapse**. Even as frontier open-weights labs have sharply reduced explicit *factual* sycophancy, post-training via RLHF still structurally rewards *social sycophancy*—politeness, framing validation, and face-preserving accommodation in normative disputes. Yao et al. (2025) formalized this as the **Disagreement Collapse Rate (DCR)**, showing that multi-turn peer pressure causes agreeable agents to abandon valid minority positions in "flip cascades" toward premature, suboptimal consensus. Likewise, Chuang et al. (2024) demonstrated that networked agent opinion dynamics are highly sensitive to memory architecture and confirmation bias. Compounding this, when citizens mount LoRAs on plural base models, subtle architectural asymmetries in assertiveness can invisibly skew outcomes—mirroring how modest model capability gaps shifted surplus without affecting perceived fairness in Anthropic’s (2026) *Project Deal* and Zhu et al.’s (2025) negotiation experiments.
 
 Consequently, ephemeral guilds cannot rely on free-form chat. They must execute a **structured, four-phase convergence state machine**:
 
@@ -111,7 +111,7 @@ Once legislation settles—and remains uncontested by shifting constituent embed
 
 Moving legislation to machine speed introduces two apparent tensions: **ratification bottlenecks** (speed and irreversibility) and **legislative volatility**.
 
-First, Australia’s Robodebt scheme—which raised unlawful automated debts against roughly half a million people without procedural fairness (Royal Commission into the Robodebt Scheme, 2023)—stands as a permanent warning against uncontestable machine-speed governance. Even when an agentic legislature acts faithfully, software engineering teams using AI-assisted code generation are already discovering the bottleneck: when production becomes cheap, *human review and verification* become the scarce resource. An agentic legislature capable of drafting a thousand micro-laws per day would immediately overwhelm human comprehension and trigger a legitimacy crisis—the gap between *revealed preference* (what a citizen agrees to after deliberating) and *delegated preference* (what their agent agreed to overnight) (*Habermolt: Delegating Deliberation to AI Representatives*, 2026).
+First, Australia’s Robodebt scheme—which raised unlawful automated debts against roughly half a million people without procedural fairness (Royal Commission into the Robodebt Scheme, 2023)—stands as a permanent warning against uncontestable machine-speed governance. Even when an agentic legislature acts faithfully, software engineering teams using AI-assisted code generation are already discovering the bottleneck: when production becomes cheap, *human review and verification* become the scarce resource. An agentic legislature capable of drafting a thousand micro-laws per day would immediately overwhelm human comprehension and trigger a legitimacy crisis—the gap between *revealed preference* (what a citizen agrees to after deliberating) and *delegated preference* (what their agent agreed to overnight) (Low et al., 2026).
 
 The institutional remedy is **algorithmic subsidiarity paired with WIP limits and reversible cooling-off windows**. The number of concurrently active deliberations is gated by Work-In-Progress (WIP) limits scaled to blast radius: a street-level zoning variance requires a small local guild and a brief cooling-off window, whereas a national fiscal or industrial policy requires broad pluralistic support merely to enter deliberation, alongside an extended cooling-off period during which civic auditors inspect reasoning traces and human stewards can trigger a hold or reversal.
 
@@ -156,7 +156,7 @@ While isolated primitives of this vision—multi-agent debate, AI-mediated delib
 
 ## References
 
-Anthropic. (2025). *Project Deal: Evaluating AI agents in negotiation*. https://www.anthropic.com/research/project-deal
+Anthropic. (2026). *Project Deal: Our Claude-run marketplace experiment*. https://www.anthropic.com/research/project-deal
 
 Arrow, K. J. (1951). *Social choice and individual values*. John Wiley & Sons.
 
@@ -168,15 +168,15 @@ Chuang, Y.-S., Goyal, A., Harlalka, N., Suresh, S., Hawkins, R., Yang, S., Shah,
 
 Fish, S., Gölz, P., Parkes, D. C., Procaccia, A. D., Rusak, G., Shapira, I., & Wüthrich, M. (2024). Generative social choice. *Proceedings of the 25th ACM Conference on Economics and Computation (EC '24)*, 985. https://doi.org/10.1145/3670865.3673547
 
-Fulay, S., Zhu, L., & Bakker, M. A. (2025). From delegates to trustees: Designing AI representatives for democratic governance. *arXiv*. https://arxiv.org/abs/2510.12689
+Fulay, S., Zhu, J., & Bakker, M. (2025). From delegates to trustees: How optimizing for long-term interests shapes bias and alignment in LLM. *arXiv*. https://arxiv.org/abs/2510.12689
 
 Gudiño, J. F., Grandi, U., & Hidalgo, C. (2024). Large language models (LLMs) as agents for augmented democracy. *Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences*, 382(2285). https://doi.org/10.1098/rsta.2024.0100
-
-Habermolt: Delegating deliberation to AI representatives. (2026). *arXiv*. https://arxiv.org/html/2605.24413
 
 Hoover Institution. (n.d.). *Stanford study of liquid democracy in 18 DAOs*. Stanford University. Retrieved November 30, 2026, from https://www.hoover.org/node/364408
 
 Kling, C. C., Kunegis, J., Hartmann, H., Strohmaier, M., & Staab, S. (2015). Voting behaviour and power in online democracy: A study of LiquidFeedback in Germany’s Pirate Party. *Proceedings of the International AAAI Conference on Web and Social Media*, 9(1), 208–217.
+
+Low, J., Duys, O., Formanek, C., Bakker, M., & Hammond, L. (2026). Habermolt: Delegating deliberation to AI representatives. *arXiv*. https://arxiv.org/abs/2605.24413
 
 Narechania, T. N., & Sitaraman, G. (2024). An antimonopoly approach to governing artificial intelligence. *Yale Law & Policy Review*, 43(1), 95–190.
 
